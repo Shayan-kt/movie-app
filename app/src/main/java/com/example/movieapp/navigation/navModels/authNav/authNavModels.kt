@@ -14,12 +14,8 @@ object AuthNav {
     }
 
     @Serializable
-    object SignUpModal {
-        const val ROUTE = "signup"
-    }
+    object SignUpModal
 
     @Serializable
-    object InformationModal {
-        const val ROUTE = "information"
-    }
+    object InformationModal
 }

@@ -3,7 +3,6 @@ package com.example.movieapp.navigation
 import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
-import androidx.navigation.compose.navigation
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navigation
 import androidx.navigation.toRoute
@@ -84,6 +83,4 @@ fun MainNavGraph() {
 }
 
 @Serializable
-object SplashScreenModal {
-    const val ROUTE = "splash"
-}
+object SplashScreenModal

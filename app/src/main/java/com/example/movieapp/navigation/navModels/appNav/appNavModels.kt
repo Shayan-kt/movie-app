@@ -22,19 +22,11 @@ object AppNav {
     data class SearchModal(
         val email: String? = "",
         val name: String? = ""
-    ){
-        companion object{
-            const val ROUTE = "search"
-        }
-    }
+    )
 
     @Serializable
     data class DetailsModal(
         val id: Int
-    ){
-        companion object{
-            const val ROUTE = "details"
-        }
-    }
+    )
 
 }

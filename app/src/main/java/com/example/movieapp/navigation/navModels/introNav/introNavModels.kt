@@ -15,8 +15,6 @@ object IntroNav {
     }
 
     @Serializable
-    object SelectFavoriteMovieGenres {
-        const val ROUTE = "selectedMovieGenre"
-    }
+    object SelectFavoriteMovieGenres
 
 }
